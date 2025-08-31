@@ -1,0 +1,37 @@
+/* Definisikan palet warna baru untuk seluruh aplikasi */
+:root {
+  /* Palet Warna Baru */
+  --primary-color: #2563eb;    /* Biru Profesional */
+  --secondary-color: #111827; /* Abu-abu Sangat Gelap untuk Teks */
+  --bg-color: #f3f4f6;         /* Latar Belakang Cerah */
+  --card-bg: #ffffff;         /* Warna Kartu/Panel */
+  --border-color: #e5e7eb;    /* Warna Garis/Batas */
+
+  /* Aksen Opsional */
+  --accent-success: #16a34a;   /* Hijau untuk Sukses/Setuju */
+  --accent-danger: #dc2626;    /* Merah untuk Error/Tolak */
+  --accent-warning: #f97316;   /* Oranye untuk Peringatan */
+}
+
+/* Terapkan warna dasar secara global */
+body {
+  background-color: var(--bg-color);
+  color: var(--secondary-color);
+  font-family: sans-serif; /* Ini akan kita perbarui di langkah selanjutnya */
+}
+
+/* Pastikan semua kartu/panel menggunakan warna latar baru */
+.card, .login-card, .register-card, .detail-card, .table-card, .form-card, .welcome-card, .status-card, .action-card {
+  background-color: var(--card-bg);
+}
+
+/* Pastikan semua tombol utama menggunakan warna primer baru */
+.btn-login, .btn-register, .btn-primary, .btn-action, .btn-detail {
+  background-color: var(--primary-color);
+}
+.btn-approve {
+  background-color: var(--accent-success);
+}
+.btn-reject, .btn-logout {
+  background-color: var(--accent-danger);
+}
