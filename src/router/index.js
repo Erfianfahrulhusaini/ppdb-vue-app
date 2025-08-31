@@ -11,40 +11,40 @@ const routes = [
   {
     path: '/profil-sekolah',
     name: 'ProfilSekolah',
-    component: () => import('../views/ProfilSekolahView.vue')
+    component: () => import('../Views/ProfilSekolahView.vue')
   },
   {
     path: '/alur',
     name: 'Alur',
-    component: () => import('../views/AlurView.vue')
+    component: () => import('../Views/AlurView.vue')
   },
   {
     path: '/faq',
     name: 'FAQ',
-    component: () => import('../views/FAQView.vue')
+    component: () => import('../Views/FAQView.vue')
   },
   {
     path: '/login',
     name: 'Login',
-    component: () => import('../views/LoginView.vue')
+    component: () => import('../Views/LoginView.vue')
   },
   {
     path: '/register',
     name: 'Register',
-    component: () => import('../views/RegisterView.vue')
+    component: () => import('../Views/RegisterView.vue')
   },
 
   // --- Rute Siswa (Terlindungi) ---
   {
     path: '/dashboard',
     name: 'Dashboard',
-    component: () => import('../views/DashboardView.vue'),
+    component: () => import('../Views/DashboardView.vue'),
     meta: { requiresAuth: true }
   },
   {
     path: '/formulir',
     name: 'Formulir',
-    component: () => import('../views/FormulirView.vue'),
+    component: () => import('../Views/FormulirView.vue'),
     meta: { requiresAuth: true }
   },
 
