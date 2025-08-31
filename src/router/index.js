@@ -52,13 +52,13 @@ const routes = [
   {
     path: '/admin/dashboard',
     name: 'AdminDashboard',
-    component: () => import('../views/AdminDashboardView.vue'),
+    component: () => import('../Views/AdminDashboardView.vue'),
     meta: { requiresAdmin: true }
   },
   {
     path: '/admin/pendaftar/:id',
     name: 'AdminDetail',
-    component: () => import('../views/AdminDetailView.vue'),
+    component: () => import('../Views/AdminDetailView.vue'),
     meta: { requiresAdmin: true }
   }
 ];
